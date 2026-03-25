@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MindALot — India's most trusted 24/7 mental wellness platform. Connect with licensed counsellors anonymously, access self-assessments, and start your healing journey today.">
+<meta property="og:title" content="MindALot – Mental Wellness, Reimagined">
+<meta property="og:description" content="Connect with licensed counsellors anonymously. 24/7 support, 12 Indian languages, clinical quizzes, and more.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mindalot.care/og-image.jpg">
+<title>MindALot – Mental Wellness, Reimagined</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <div class="logo-icon">M</div>
+      <span>Mind<span class="logo-accent">ALot</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#counselors" class="nav-link">Counselors</a></li>
+      <li><a href="#resources" class="nav-link">Resources</a></li>
+      <li><a href="#blog" class="nav-link">Blog</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-book" onclick="openBooking()">Book Session</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-video-bg">
+    <iframe class="hero-iframe"
+      title="MindALot background ambience video"
+      src="https://www.youtube.com/embed/XUQPHJzrDXk?autoplay=1&mute=1&loop=1&playlist=XUQPHJzrDXk&controls=0&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&enablejsapi=0"
+      style="border:0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen></iframe>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-inner">
+  <div class="hero-content">
+    <div class="hero-badge animate-fadeup">
+      <span class="badge-dot"></span> India's Most Trusted Mental Wellness Platform
+    </div>
+    <h1 class="hero-title animate-fadeup delay-1">
+      Your Mind Deserves<br>
+      <span class="gradient-text">Real Care,</span><br>
+      Right Now
+    </h1>
+    <p class="hero-sub animate-fadeup delay-2">
+      Connect instantly with trained counsellors — anonymously, securely, and without judgement. Available 24/7, across languages, from anywhere in the world.
+    </p>
+    <div class="hero-actions animate-fadeup delay-3">
+      <button class="btn-primary" onclick="openBooking()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Talk to a Counsellor
+      </button>
+      <button class="btn-secondary" onclick="smoothScrollTo('#about')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        See How It Works
+      </button>
+    </div>
+    <div class="hero-trust animate-fadeup delay-4">
+      <div class="trust-item"><span class="trust-num" data-count="50">0</span>+ <span>Institutions</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-num" data-count="10000">0</span>+ <span>Sessions</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-num" data-count="98">0</span>% <span>Satisfaction</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-num" data-count="24">0</span>/7 <span>Support</span></div>
+    </div>
+  </div>
+  <div class="hero-visual animate-fadein delay-2">
+    <div class="phone-mockup">
+      <div class="phone-screen">
+        <div class="phone-header">
+          <div class="avatar-sm"></div>
+          <div>
+            <div class="phone-name">Dr. Priya S.</div>
+            <div class="phone-status"><span class="online-dot"></span> Online Now</div>
+          </div>
+          <div class="phone-lock">🔒</div>
+        </div>
+        <div class="chat-bubbles">
+          <div class="bubble bubble-left">Hi, I'm here for you. What's on your mind today?</div>
+          <div class="bubble bubble-right">I've been really stressed about exams…</div>
+          <div class="bubble bubble-left">That's completely valid. Let's work through this together 💙</div>
+          <div class="bubble-typing"><span></span><span></span><span></span></div>
+        </div>
+        <div class="phone-footer">
+          <div class="input-bar">Type a message…</div>
+        </div>
+      </div>
+      <div class="phone-glow"></div>
+    </div>
+    <div class="floating-card card-mood">
+      <div class="card-emoji">😌</div>
+      <div>
+        <div class="card-label">Mood Check-In</div>
+        <div class="card-val">Feeling better today</div>
+      </div>
+    </div>
+    <div class="floating-card card-anon">
+      <div class="card-icon">🛡️</div>
+      <div>
+        <div class="card-label">100% Anonymous</div>
+        <div class="card-val">No identity required</div>
+      </div>
+    </div>
+  </div>
+  </div><!-- /.hero-inner -->
+</section>
+
+<!-- PARTNERS BAND -->
+<section class="partners-band">
+  <div class="partners-container">
+    <p class="partners-label">Trusted by 50+ Karnataka institutions &amp; schools</p>
+    <div class="partners-track" aria-label="Trusted institutions marquee">
+      <!-- Row 1 — duplicated for seamless loop -->
+      <div class="partner-logo"><span class="pl-abbr">VJC</span><span class="pl-name">Vishwajyothi PU College</span></div>
+      <div class="partner-logo"><span class="pl-abbr">SCC</span><span class="pl-name">St. Claret College</span></div>
+      <div class="partner-logo"><span class="pl-abbr">MVJ</span><span class="pl-name">MVJ College of Engineering</span></div>
+      <div class="partner-logo"><span class="pl-abbr">JNC</span><span class="pl-name">Jyothi Nivas College</span></div>
+      <div class="partner-logo"><span class="pl-abbr">KJC</span><span class="pl-name">Kristu Jayanti College</span></div>
+      <div class="partner-logo"><span class="pl-abbr">MCC</span><span class="pl-name">Mount Carmel College</span></div>
+      <div class="partner-logo"><span class="pl-abbr">SJC</span><span class="pl-name">St. Joseph's Commerce College</span></div>
+      <div class="partner-logo"><span class="pl-abbr">NGMS</span><span class="pl-name">New Gnana Maruthi School</span></div>
+      <div class="partner-logo"><span class="pl-abbr">RNS</span><span class="pl-name">RNS Institute of Technology</span></div>
+      <div class="partner-logo"><span class="pl-abbr">BMSE</span><span class="pl-name">BMS Evening College</span></div>
+      <div class="partner-logo"><span class="pl-abbr">SAC</span><span class="pl-name">St. Aloysius College</span></div>
+      <div class="partner-logo"><span class="pl-abbr">DAV</span><span class="pl-name">DAV Public School, Bangalore</span></div>
+      <!-- Duplicate for infinite scroll -->
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">VJC</span><span class="pl-name">Vishwajyothi PU College</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">SCC</span><span class="pl-name">St. Claret College</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">MVJ</span><span class="pl-name">MVJ College of Engineering</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">JNC</span><span class="pl-name">Jyothi Nivas College</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">KJC</span><span class="pl-name">Kristu Jayanti College</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">MCC</span><span class="pl-name">Mount Carmel College</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">SJC</span><span class="pl-name">St. Joseph's Commerce College</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">NGMS</span><span class="pl-name">New Gnana Maruthi School</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">RNS</span><span class="pl-name">RNS Institute of Technology</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">BMSE</span><span class="pl-name">BMS Evening College</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">SAC</span><span class="pl-name">St. Aloysius College</span></div>
+      <div class="partner-logo" aria-hidden="true"><span class="pl-abbr">DAV</span><span class="pl-name">DAV Public School, Bangalore</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section class="stats-band">
+  <div class="stats-container">
+    <div class="stat-card">
+      <div class="stat-num counter" data-target="50">0</div>
+      <div class="stat-label">Partner Institutions</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num counter" data-target="200">0</div>
+      <div class="stat-label">Expert Counsellors</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num counter" data-target="15000">0</div>
+      <div class="stat-label">Lives Supported</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num counter" data-target="4.9">0</div>
+      <div class="stat-label">App Rating</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num counter" data-target="12">0</div>
+      <div class="stat-label">Languages Supported</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-tag">Our Story</div>
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <h2 class="section-title">Mental health support<br>that <span class="gradient-text">actually works</span></h2>
+        <p class="about-text">MindALot was born from a simple belief: everyone deserves access to real, professional mental health support — without stigma, without paperwork, and without waiting weeks for an appointment.</p>
+        <p class="about-text">We built a platform where you can talk to a trained counsellor in minutes, stay completely anonymous, and access resources that actually make a difference in your daily life.</p>
+        <div class="about-pillars">
+          <div class="pillar"><div class="pillar-icon">🔒</div><div><strong>Anonymous First</strong><br>No names, no judgement</div></div>
+          <div class="pillar"><div class="pillar-icon">⚡</div><div><strong>Instant Access</strong><br>Connect in under 2 minutes</div></div>
+          <div class="pillar"><div class="pillar-icon">🌍</div><div><strong>Global Reach</strong><br>Multi-language, multi-timezone</div></div>
+          <div class="pillar"><div class="pillar-icon">🏥</div><div><strong>Clinical Bridge</strong><br>Referrals when needed</div></div>
+        </div>
+      </div>
+      <div class="about-right reveal">
+        <div class="about-visual">
+          <div class="about-card ac-1">
+            <div class="ac-icon">🧠</div>
+            <div class="ac-text"><strong>Evidence-Based</strong><br>All counsellors are trained in CBT, DBT & more</div>
+          </div>
+          <div class="about-card ac-2">
+            <div class="ac-icon">📊</div>
+            <div class="ac-text"><strong>Progress Tracking</strong><br>Visual mood & goal dashboards</div>
+          </div>
+          <div class="about-card ac-3">
+            <div class="ac-icon">💬</div>
+            <div class="ac-text"><strong>Always Here</strong><br>Chat, voice or video — your choice</div>
+          </div>
+          <div class="about-bg-circle"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-works section" id="how">
+  <div class="container">
+    <div class="section-tag">Simple Process</div>
+    <h2 class="section-title text-center">Get support in <span class="gradient-text">3 easy steps</span></h2>
+    <p class="section-sub text-center">No appointments. No forms. No waiting rooms.</p>
+    <div class="steps-grid">
+      <div class="step-card reveal">
+        <div class="step-num">01</div>
+        <div class="step-icon">🎭</div>
+        <h3>Choose Your Alias</h3>
+        <p>Start with complete anonymity. No real name, no email required. You are safe here.</p>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step-card reveal delay-1">
+        <div class="step-num">02</div>
+        <div class="step-icon">🤝</div>
+        <h3>Match with a Counsellor</h3>
+        <p>Tell us what you need. Our smart system instantly connects you with the right trained professional.</p>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step-card reveal delay-2">
+        <div class="step-num">03</div>
+        <div class="step-icon">💙</div>
+        <h3>Start Healing</h3>
+        <p>Chat, voice call, or video — your choice. Track your mood, set goals, and grow every day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-tag">What We Offer</div>
+    <h2 class="section-title text-center">Wellness solutions for <span class="gradient-text">every need</span></h2>
+    <p class="section-sub text-center">Whether you're an individual, a student, or an organization — we have the right support for you.</p>
+    <div class="services-tabs">
+      <button class="tab-btn active" data-tab="individual">Individual</button>
+      <button class="tab-btn" data-tab="institutions">Institutions</button>
+      <button class="tab-btn" data-tab="corporates">Corporates</button>
+    </div>
+    <div class="tab-content active" id="tab-individual">
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon-wrap"><span>💬</span></div>
+          <h3>Live Chat Counselling</h3>
+          <p>Real-time text conversations with licensed therapists, available any hour of the day or night.</p>
+          <ul class="service-features">
+            <li>Instant connection, no wait list</li>
+            <li>Completely anonymous sessions</li>
+            <li>Multi-language support</li>
+          </ul>
+          <a href="#" class="service-link" onclick="openBooking()">Book Now →</a>
+        </div>
+        <div class="service-card reveal delay-1">
+          <div class="service-icon-wrap"><span>🎯</span></div>
+          <h3>Goal-Based Coaching</h3>
+          <p>Set personal wellness goals and receive daily behavioural nudges to keep you on track.</p>
+          <ul class="service-features">
+            <li>Personalized growth plans</li>
+            <li>Daily check-in reminders</li>
+            <li>Progress visualisation</li>
+          </ul>
+          <a href="#" class="service-link" onclick="openBooking()">Get Started →</a>
+        </div>
+        <div class="service-card reveal delay-2">
+          <div class="service-icon-wrap"><span>📋</span></div>
+          <h3>Self-Assessments</h3>
+          <p>Bite-sized, clinically validated quizzes to understand your mental health landscape.</p>
+          <ul class="service-features">
+            <li>Anxiety, depression & stress scales</li>
+            <li>Instant personalised insights</li>
+            <li>Track changes over time</li>
+          </ul>
+          <a href="#resources" class="service-link">Take a Quiz →</a>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon-wrap"><span>🎧</span></div>
+          <h3>Audio & Video Therapy</h3>
+          <p>Prefer talking? Move to voice or video sessions seamlessly within the same session.</p>
+          <ul class="service-features">
+            <li>End-to-end encrypted calls</li>
+            <li>No app download needed</li>
+            <li>Flexible session lengths</li>
+          </ul>
+          <a href="#" class="service-link" onclick="openBooking()">Book Call →</a>
+        </div>
+        <div class="service-card reveal delay-1">
+          <div class="service-icon-wrap"><span>📖</span></div>
+          <h3>Guided Journaling</h3>
+          <p>Expert-crafted prompts to help you process emotions and build self-awareness over time.</p>
+          <ul class="service-features">
+            <li>Daily reflection prompts</li>
+            <li>Mood-linked journal entries</li>
+            <li>Private and encrypted</li>
+          </ul>
+          <a href="#resources" class="service-link">Explore →</a>
+        </div>
+        <div class="service-card reveal delay-2">
+          <div class="service-icon-wrap"><span>🏥</span></div>
+          <h3>Clinical Escalation</h3>
+          <p>When you need more than counselling, we connect you with partner hospitals and psychiatrists.</p>
+          <ul class="service-features">
+            <li>Verified hospital network</li>
+            <li>Warm handoff from counsellor</li>
+            <li>Continuity of care</li>
+          </ul>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+    <div class="tab-content" id="tab-institutions">
+      <div class="inst-hero reveal">
+        <div class="inst-text">
+          <h3>Built for Universities & Schools</h3>
+          <p>One in four students experience a significant mental health crisis during their academic life. MindALot gives institutions a discreet, scalable, 24/7 counselling infrastructure — without adding headcount.</p>
+          <ul class="inst-list">
+            <li>🎓 Anonymous student-first platform</li>
+            <li>📊 Admin dashboard with anonymised analytics</li>
+            <li>🌐 Multi-campus & multi-language support</li>
+            <li>🔔 Proactive outreach campaigns</li>
+            <li>📋 Monthly wellness reports for leadership</li>
+            <li>🤝 Dedicated institutional success manager</li>
+          </ul>
+          <button class="btn-primary" onclick="openBooking()">Schedule a Demo</button>
+        </div>
+        <div class="inst-visual">
+          <div class="dashboard-preview">
+            <div class="dash-header">Institution Dashboard</div>
+            <div class="dash-stats">
+              <div class="dash-stat"><div class="ds-num">847</div><div class="ds-label">Active Users</div></div>
+              <div class="dash-stat"><div class="ds-num">92%</div><div class="ds-label">Satisfaction</div></div>
+              <div class="dash-stat"><div class="ds-num">1,204</div><div class="ds-label">Sessions This Month</div></div>
+            </div>
+            <div class="dash-chart">
+              <div class="bar" style="height:40%"></div>
+              <div class="bar" style="height:65%"></div>
+              <div class="bar" style="height:55%"></div>
+              <div class="bar" style="height:80%"></div>
+              <div class="bar" style="height:70%"></div>
+              <div class="bar" style="height:90%"></div>
+              <div class="bar" style="height:75%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-content" id="tab-corporates">
+      <div class="corp-grid reveal">
+        <div class="corp-card">
+          <div class="corp-icon">📈</div>
+          <h4>Reduce Burnout</h4>
+          <p>Smart goal nudges and counselling reduce burnout rates by up to 40% within 3 months.</p>
+        </div>
+        <div class="corp-card">
+          <div class="corp-icon">🔐</div>
+          <h4>Privacy-First Analytics</h4>
+          <p>HR gets actionable insights without ever seeing individual employee data.</p>
+        </div>
+        <div class="corp-card">
+          <div class="corp-icon">🌙</div>
+          <h4>Always Available</h4>
+          <p>Support during evenings, weekends, and across time zones — for global teams.</p>
+        </div>
+        <div class="corp-card">
+          <div class="corp-icon">💼</div>
+          <h4>EAP Alternative</h4>
+          <p>More effective and more accessible than traditional Employee Assistance Programs.</p>
+        </div>
+      </div>
+      <div class="corp-cta reveal">
+        <h3>Ready to invest in your team's wellbeing?</h3>
+        <button class="btn-primary" onclick="openBooking()">Request Corporate Deck</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COUNSELORS -->
+<section class="counselors section" id="counselors">
+  <div class="container">
+    <div class="section-tag">Our Team</div>
+    <h2 class="section-title text-center">Meet your <span class="gradient-text">counsellors</span></h2>
+    <p class="section-sub text-center">Every counsellor is verified, trained, and ready — not just certified on paper.</p>
+    <div class="counselors-grid">
+      <div class="counselor-card reveal" onclick="openCounselorModal('priya')">
+        <div class="counselor-img c1">
+          <div class="counselor-badge">⭐ 4.9</div>
+          <div class="counselor-available">Available Now</div>
+        </div>
+        <div class="counselor-info">
+          <h3>Dr. Priya Sharma</h3>
+          <div class="counselor-spec">Anxiety · Depression · Relationships</div>
+          <div class="counselor-exp">8 years experience · CBT & DBT</div>
+          <div class="counselor-lang">🇮🇳 Hindi · English</div>
+        </div>
+        <button class="btn-counsel" onclick="event.stopPropagation(); openBookingFor('Dr. Priya Sharma')">Book Session</button>
+      </div>
+      <div class="counselor-card reveal delay-1" onclick="openCounselorModal('rahul')">
+        <div class="counselor-img c2">
+          <div class="counselor-badge">⭐ 4.8</div>
+          <div class="counselor-available avail-soon">In 30 mins</div>
+        </div>
+        <div class="counselor-info">
+          <h3>Rahul Menon</h3>
+          <div class="counselor-spec">Stress · Career · Academic Pressure</div>
+          <div class="counselor-exp">6 years experience · Solution-Focused</div>
+          <div class="counselor-lang">🇮🇳 Malayalam · English · Tamil</div>
+        </div>
+        <button class="btn-counsel" onclick="event.stopPropagation(); openBookingFor('Rahul Menon')">Book Session</button>
+      </div>
+      <div class="counselor-card reveal delay-2" onclick="openCounselorModal('ananya')">
+        <div class="counselor-img c3">
+          <div class="counselor-badge">⭐ 5.0</div>
+          <div class="counselor-available">Available Now</div>
+        </div>
+        <div class="counselor-info">
+          <h3>Dr. Ananya Bose</h3>
+          <div class="counselor-spec">Trauma · PTSD · Grief</div>
+          <div class="counselor-exp">12 years experience · EMDR Trained</div>
+          <div class="counselor-lang">🇮🇳 Bengali · English</div>
+        </div>
+        <button class="btn-counsel" onclick="event.stopPropagation(); openBookingFor('Dr. Ananya Bose')">Book Session</button>
+      </div>
+      <div class="counselor-card reveal delay-3" onclick="openCounselorModal('vivek')">
+        <div class="counselor-img c4">
+          <div class="counselor-badge">⭐ 4.7</div>
+          <div class="counselor-available avail-soon">In 1 hour</div>
+        </div>
+        <div class="counselor-info">
+          <h3>Vivek Nair</h3>
+          <div class="counselor-spec">Addiction · Self-Esteem · Identity</div>
+          <div class="counselor-exp">9 years experience · Mindfulness-Based</div>
+          <div class="counselor-lang">🇮🇳 Kannada · English · Hindi</div>
+        </div>
+        <button class="btn-counsel" onclick="event.stopPropagation(); openBookingFor('Vivek Nair')">Book Session</button>
+      </div>
+    </div>
+    <div class="counselors-cta reveal">
+      <p>Can't find the right fit? Our matching system will connect you automatically.</p>
+      <button class="btn-primary" onclick="openBooking()">Let Us Match You</button>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section class="resources section" id="resources">
+  <div class="container">
+    <div class="section-tag">Content Hub</div>
+    <h2 class="section-title text-center">Resources crafted by <span class="gradient-text">real experts</span></h2>
+    <div class="resources-tabs">
+      <button class="res-tab active" data-res="videos">📹 Videos</button>
+      <button class="res-tab" data-res="podcasts">🎙 Podcasts</button>
+      <button class="res-tab" data-res="blogs">📝 Blogs</button>
+      <button class="res-tab" data-res="quizzes">🧩 Quizzes</button>
+    </div>
+    <div class="res-content active" id="res-videos">
+      <div class="video-grid">
+        <div class="video-card reveal" onclick="playVideo(this, 'Understanding Anxiety')">
+          <div class="video-thumb vt1">
+            <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg></div>
+            <div class="video-dur">12:34</div>
+          </div>
+          <div class="video-meta">
+            <div class="video-category">Anxiety</div>
+            <h4>Understanding Anxiety: What's Really Happening in Your Brain</h4>
+            <div class="video-author">Dr. Priya Sharma · 45K views</div>
+          </div>
+        </div>
+        <div class="video-card reveal delay-1" onclick="playVideo(this, 'Sleep & Mental Health')">
+          <div class="video-thumb vt2">
+            <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg></div>
+            <div class="video-dur">08:21</div>
+          </div>
+          <div class="video-meta">
+            <div class="video-category">Sleep</div>
+            <h4>Why Sleep is the Foundation of Mental Health</h4>
+            <div class="video-author">Rahul Menon · 28K views</div>
+          </div>
+        </div>
+        <div class="video-card reveal delay-2" onclick="playVideo(this, 'Breathing for Calm')">
+          <div class="video-thumb vt3">
+            <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg></div>
+            <div class="video-dur">05:47</div>
+          </div>
+          <div class="video-meta">
+            <div class="video-category">Mindfulness</div>
+            <h4>4-7-8 Breathing: The Science-Backed Calm-Down Technique</h4>
+            <div class="video-author">Dr. Ananya Bose · 72K views</div>
+          </div>
+        </div>
+        <div class="video-card reveal delay-3" onclick="playVideo(this, 'Overcoming Burnout')">
+          <div class="video-thumb vt4">
+            <div class="play-btn"><svg viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg></div>
+            <div class="video-dur">15:02</div>
+          </div>
+          <div class="video-meta">
+            <div class="video-category">Burnout</div>
+            <h4>Overcoming Burnout: Practical Steps That Actually Work</h4>
+            <div class="video-author">Vivek Nair · 61K views</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="res-content" id="res-podcasts">
+      <div class="podcast-list">
+        <div class="podcast-card reveal">
+          <div class="podcast-cover p1">🎙</div>
+          <div class="podcast-info">
+            <h4>The Calm Within: Season 2</h4>
+            <p>Conversations about navigating life's hardest moments with grace and resilience.</p>
+            <div class="podcast-meta">24 Episodes · Latest: "Anger as Information"</div>
+          </div>
+          <button class="podcast-play">▶</button>
+        </div>
+        <div class="podcast-card reveal delay-1">
+          <div class="podcast-cover p2">🎧</div>
+          <div class="podcast-info">
+            <h4>Mind Talk with Dr. Priya</h4>
+            <p>Weekly deep-dives into anxiety, relationships, and building mental strength.</p>
+            <div class="podcast-meta">38 Episodes · Latest: "When Worry Becomes Too Much"</div>
+          </div>
+          <button class="podcast-play">▶</button>
+        </div>
+        <div class="podcast-card reveal delay-2">
+          <div class="podcast-cover p3">🧘</div>
+          <div class="podcast-info">
+            <h4>Student Wellness Diaries</h4>
+            <p>Real stories and expert advice for students facing academic pressure and anxiety.</p>
+            <div class="podcast-meta">16 Episodes · Latest: "Surviving Exam Season"</div>
+          </div>
+          <button class="podcast-play">▶</button>
+        </div>
+      </div>
+    </div>
+    <div class="res-content" id="res-blogs">
+      <div class="blog-grid">
+        <div class="blog-card blog-featured reveal">
+          <div class="blog-img bi1"></div>
+          <div class="blog-body">
+            <div class="blog-tag">Mental Wellness</div>
+            <h3>7 Micro-Habits That Actually Improve Your Mental Health</h3>
+            <p>Small, sustainable changes that compound into massive wellbeing improvements over 30 days.</p>
+            <div class="blog-footer">
+              <span>Dr. Priya Sharma</span>
+              <span>8 min read</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card reveal delay-1">
+          <div class="blog-img bi2"></div>
+          <div class="blog-body">
+            <div class="blog-tag">Anxiety</div>
+            <h3>How to Stop an Anxiety Spiral Before It Takes Over</h3>
+            <div class="blog-footer"><span>Rahul Menon</span><span>5 min read</span></div>
+          </div>
+        </div>
+        <div class="blog-card reveal delay-2">
+          <div class="blog-img bi3"></div>
+          <div class="blog-body">
+            <div class="blog-tag">Relationships</div>
+            <h3>Setting Healthy Boundaries Without Feeling Guilty</h3>
+            <div class="blog-footer"><span>Dr. Ananya Bose</span><span>6 min read</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="res-content" id="res-quizzes">
+      <div class="quiz-grid">
+        <div class="quiz-card reveal" onclick="startQuiz('anxiety')">
+          <div class="quiz-icon">😰</div>
+          <h4>Anxiety Scale (GAD-7)</h4>
+          <p>Clinically validated 7-question assessment to understand your anxiety levels.</p>
+          <div class="quiz-meta">7 questions · 3 min</div>
+          <button class="quiz-btn">Take Quiz</button>
+        </div>
+        <div class="quiz-card reveal delay-1" onclick="startQuiz('depression')">
+          <div class="quiz-icon">🌧</div>
+          <h4>Depression Screen (PHQ-9)</h4>
+          <p>Standardised screening tool used by mental health professionals worldwide.</p>
+          <div class="quiz-meta">9 questions · 4 min</div>
+          <button class="quiz-btn">Take Quiz</button>
+        </div>
+        <div class="quiz-card reveal delay-2" onclick="startQuiz('burnout')">
+          <div class="quiz-icon">🔥</div>
+          <h4>Burnout Index</h4>
+          <p>Identify where you are on the burnout spectrum and what to do about it.</p>
+          <div class="quiz-meta">10 questions · 5 min</div>
+          <button class="quiz-btn">Take Quiz</button>
+        </div>
+        <div class="quiz-card reveal delay-3" onclick="startQuiz('stress')">
+          <div class="quiz-icon">💆</div>
+          <h4>Stress Resilience Check</h4>
+          <p>Discover your stress resilience style and personalised coping strategies.</p>
+          <div class="quiz-meta">8 questions · 4 min</div>
+          <button class="quiz-btn">Take Quiz</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="section-tag">Real Stories</div>
+    <h2 class="section-title text-center">Voices of <span class="gradient-text">healing</span></h2>
+    <div class="testimonial-carousel">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"No one asked me for my name, and yet I've never felt more seen. Within 10 minutes I was talking to a real counsellor who actually listened."</p>
+          <div class="testi-author"><div class="testi-avatar ta1"></div><div><strong>Anonymous Student</strong><br>Chennai, Tamil Nadu</div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"As an HR manager, MindALot transformed how we support our employees. The dashboard insights helped us catch burnout patterns we'd never noticed before."</p>
+          <div class="testi-author"><div class="testi-avatar ta2"></div><div><strong>Meera K.</strong><br>HR Manager, Bengaluru</div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"I was skeptical about online counselling. But after my first session with Dr. Priya, I realised this was exactly what I needed. Real help, real fast."</p>
+          <div class="testi-author"><div class="testi-avatar ta3"></div><div><strong>Arjun R.</strong><br>Software Engineer, Pune</div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Our university has seen a 60% reduction in student crisis incidents since partnering with MindALot. The impact on campus culture has been profound."</p>
+          <div class="testi-author"><div class="testi-avatar ta4"></div><div><strong>Prof. Lakshmi D.</strong><br>Dean of Students, Hyderabad</div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The mood tracker and daily nudges kept me accountable on days when I couldn't even get out of bed. It's like having a wellness coach in your pocket."</p>
+          <div class="testi-author"><div class="testi-avatar ta5"></div><div><strong>Sana M.</strong><br>Freelancer, Mumbai</div></div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prevBtn" onclick="slideCarousel(-1)">←</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+        <button class="carousel-btn" id="nextBtn" onclick="slideCarousel(1)">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOOD TRACKER PREVIEW -->
+<section class="mood-section section" id="mood">
+  <div class="container">
+    <div class="mood-grid">
+      <div class="mood-left reveal">
+        <div class="section-tag">Daily Wellness</div>
+        <h2 class="section-title">Track your mood,<br><span class="gradient-text">grow every day</span></h2>
+        <p class="about-text">MindALot's daily mood check-in takes under 30 seconds — yet it builds a powerful picture of your mental health over time. See patterns, celebrate progress, and get nudges exactly when you need them.</p>
+        <div class="mood-features">
+          <div class="mood-feat"><span class="mf-icon">🌅</span><div><strong>Morning Check-In</strong><br>Set your intention for the day</div></div>
+          <div class="mood-feat"><span class="mf-icon">📈</span><div><strong>Weekly Insights</strong><br>Visual trends & progress reports</div></div>
+          <div class="mood-feat"><span class="mf-icon">🔔</span><div><strong>Smart Nudges</strong><br>Personalised reminders when you drift</div></div>
+          <div class="mood-feat"><span class="mf-icon">🎯</span><div><strong>Goal Tracker</strong><br>Break big goals into daily steps</div></div>
+        </div>
+        <button class="btn-primary" onclick="openBooking()">Start Tracking Free</button>
+      </div>
+      <div class="mood-right reveal delay-2">
+        <div class="mood-widget">
+          <div class="mw-header">
+            <span class="mw-title">How are you feeling today?</span>
+            <span class="mw-date" id="mwDate"></span>
+          </div>
+          <div class="mood-emojis">
+            <div class="mood-emoji-btn" onclick="selectMood(this,'😔','Struggling')">😔<span>Struggling</span></div>
+            <div class="mood-emoji-btn" onclick="selectMood(this,'😟','Low')">😟<span>Low</span></div>
+            <div class="mood-emoji-btn" onclick="selectMood(this,'😐','Okay')">😐<span>Okay</span></div>
+            <div class="mood-emoji-btn" onclick="selectMood(this,'🙂','Good')">🙂<span>Good</span></div>
+            <div class="mood-emoji-btn" onclick="selectMood(this,'😄','Great')">😄<span>Great</span></div>
+          </div>
+          <div class="mood-prompt" id="moodPrompt">Tap how you're feeling right now</div>
+          <div class="mood-chart-preview">
+            <div class="mcp-label">Your last 7 days</div>
+            <div class="mcp-bars">
+              <div class="mcp-day"><div class="mcp-bar" style="height:40%"></div><span>Mon</span></div>
+              <div class="mcp-day"><div class="mcp-bar" style="height:55%"></div><span>Tue</span></div>
+              <div class="mcp-day"><div class="mcp-bar" style="height:35%"></div><span>Wed</span></div>
+              <div class="mcp-day"><div class="mcp-bar" style="height:70%"></div><span>Thu</span></div>
+              <div class="mcp-day"><div class="mcp-bar" style="height:60%"></div><span>Fri</span></div>
+              <div class="mcp-day"><div class="mcp-bar" style="height:80%"></div><span>Sat</span></div>
+              <div class="mcp-day mcp-today"><div class="mcp-bar" style="height:90%"></div><span>Today</span></div>
+            </div>
+          </div>
+          <div class="mw-streak">🔥 <strong>6-day streak</strong> — Keep it up!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APP DOWNLOAD CTA -->
+<section class="app-cta" id="download">
+  <!-- Animated background orbs -->
+  <div class="app-cta-orb app-cta-orb1"></div>
+  <div class="app-cta-orb app-cta-orb2"></div>
+  <div class="app-cta-orb app-cta-orb3"></div>
+
+  <div class="container">
+    <div class="app-cta-grid reveal">
+
+      <!-- LEFT: Text + CTAs -->
+      <div class="app-cta-text">
+        <div class="app-tag-pill">
+          <span class="app-tag-dot"></span>
+          Now available on Android
+        </div>
+
+        <h2 class="app-cta-title">Your counsellor is<br><span class="app-cta-highlight">one tap away</span></h2>
+
+        <p class="app-cta-sub">Download the MindALot app and carry your complete wellness toolkit wherever you go — mood tracking, journaling, guided breathing, and instant access to licensed counsellors.</p>
+
+        <ul class="app-feature-list">
+          <li>
+            <div class="app-feat-icon">🧠</div>
+            <div><strong>AI-powered mood insights</strong><span>Daily check-ins that learn your patterns</span></div>
+          </li>
+          <li>
+            <div class="app-feat-icon">💬</div>
+            <div><strong>Instant anonymous chat</strong><span>Connect with a counsellor in under 2 minutes</span></div>
+          </li>
+          <li>
+            <div class="app-feat-icon">📓</div>
+            <div><strong>Guided journaling</strong><span>Structured prompts to clear your mind</span></div>
+          </li>
+        </ul>
+
+        <!-- Primary CTA — Google Play -->
+        <a href="https://play.google.com/store/apps/details?id=com.jagrati.zenit&pcampaignid=web_share"
+           target="_blank" rel="noopener noreferrer"
+           class="app-play-btn"
+           aria-label="Download MindALot on Google Play">
+          <div class="app-play-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
+              <path d="M3.18 23.76c.35.2.76.2 1.12 0l10.72-6.2L12 14.5l-8.82 9.26zM20.68 9.5l-2.26-1.3-3.03 3.03 3.03 3.03 2.28-1.32c.65-.38.65-1.07-.02-1.44zm-17.5-8.26c-.04.13-.06.27-.06.42v18.68c0 .15.02.29.06.42L12 12 3.18 1.24zM15.14 12l-2.96 2.96L4.3 22.76l10.84-6.26L18.42 13l-3.28-1z"/>
+            </svg>
+          </div>
+          <div class="app-play-text">
+            <span class="app-play-sub">GET IT ON</span>
+            <span class="app-play-main">Google Play</span>
+          </div>
+          <div class="app-play-arrow">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </div>
+        </a>
+
+        <!-- Secondary links row -->
+        <div class="app-secondary-row">
+          <button class="app-ios-btn" aria-label="iOS coming soon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            iOS — Coming Soon
+          </button>
+          <div class="app-rating-pill">
+            <span class="app-stars">★★★★★</span>
+            <span>4.9 &nbsp;·&nbsp; 10K+ downloads</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Phone + QR -->
+      <div class="app-cta-visual">
+        <!-- Floating phone mockup -->
+        <div class="app-phone-wrap">
+          <div class="app-phone">
+            <div class="app-screen">
+              <div class="app-notch"></div>
+              <div class="app-header-bar">
+                <span>Good morning 🌤</span>
+                <div class="app-avatar-dot"></div>
+              </div>
+              <div class="app-mood-row">
+                <span class="app-mood-emoji">😌</span>
+                <div class="app-mood-info">
+                  <strong>Feeling calm</strong>
+                  <span>Mood logged · 8:32 am</span>
+                </div>
+              </div>
+              <div class="app-card-mini">
+                <div class="app-card-tag" style="color:#5E8F80;">Today's Goal</div>
+                <div class="app-card-label">5-min breathing exercise</div>
+                <div class="app-progress-bar"><div class="app-progress-fill" style="width:60%"></div></div>
+              </div>
+              <div class="app-card-mini">
+                <div class="app-card-tag" style="color:#85BAB0;">Upcoming Session</div>
+                <div class="app-card-label">Dr. Priya · Today 6pm</div>
+                <div class="app-card-sub">💬 Chat session · 45 min</div>
+              </div>
+            </div>
+          </div>
+          <div class="app-glow"></div>
+
+          <!-- Floating notification cards -->
+          <div class="app-float-card app-float-1">
+            <span>🔔</span>
+            <div><strong>Session reminder</strong><span>Dr. Priya in 30 min</span></div>
+          </div>
+          <div class="app-float-card app-float-2">
+            <span>💛</span>
+            <div><strong>Streak: 7 days</strong><span>Keep it going!</span></div>
+          </div>
+        </div>
+
+        <!-- QR code panel -->
+        <div class="app-qr-panel">
+          <div class="app-qr-code" id="qrCodeBox">
+            <!-- QR grid pattern (decorative, actual link is the button above) -->
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="80" height="80" fill="white" rx="8"/>
+              <!-- Top-left finder -->
+              <rect x="8" y="8" width="22" height="22" rx="2" fill="#162820"/>
+              <rect x="12" y="12" width="14" height="14" rx="1" fill="white"/>
+              <rect x="15" y="15" width="8" height="8" rx="1" fill="#162820"/>
+              <!-- Top-right finder -->
+              <rect x="50" y="8" width="22" height="22" rx="2" fill="#162820"/>
+              <rect x="54" y="12" width="14" height="14" rx="1" fill="white"/>
+              <rect x="57" y="15" width="8" height="8" rx="1" fill="#162820"/>
+              <!-- Bottom-left finder -->
+              <rect x="8" y="50" width="22" height="22" rx="2" fill="#162820"/>
+              <rect x="12" y="54" width="14" height="14" rx="1" fill="white"/>
+              <rect x="15" y="57" width="8" height="8" rx="1" fill="#162820"/>
+              <!-- Data modules -->
+              <rect x="36" y="8" width="6" height="6" fill="#5E8F80"/>
+              <rect x="44" y="8" width="4" height="4" fill="#162820"/>
+              <rect x="8" y="36" width="6" height="6" fill="#5E8F80"/>
+              <rect x="16" y="36" width="4" height="4" fill="#162820"/>
+              <rect x="36" y="36" width="36" height="36" fill="none"/>
+              <rect x="36" y="36" width="6" height="6" fill="#162820"/>
+              <rect x="44" y="36" width="4" height="4" fill="#5E8F80"/>
+              <rect x="50" y="38" width="6" height="4" fill="#162820"/>
+              <rect x="58" y="36" width="4" height="6" fill="#5E8F80"/>
+              <rect x="64" y="36" width="8" height="4" fill="#162820"/>
+              <rect x="36" y="44" width="4" height="6" fill="#5E8F80"/>
+              <rect x="42" y="44" width="6" height="4" fill="#162820"/>
+              <rect x="50" y="44" width="4" height="8" fill="#162820"/>
+              <rect x="56" y="46" width="6" height="4" fill="#5E8F80"/>
+              <rect x="64" y="44" width="8" height="6" fill="#162820"/>
+              <rect x="36" y="52" width="6" height="4" fill="#162820"/>
+              <rect x="44" y="52" width="4" height="6" fill="#5E8F80"/>
+              <rect x="50" y="54" width="8" height="4" fill="#162820"/>
+              <rect x="60" y="52" width="4" height="8" fill="#162820"/>
+              <rect x="66" y="54" width="6" height="4" fill="#5E8F80"/>
+              <rect x="36" y="58" width="4" height="6" fill="#5E8F80"/>
+              <rect x="42" y="60" width="6" height="4" fill="#162820"/>
+              <rect x="50" y="60" width="6" height="6" fill="#5E8F80"/>
+              <rect x="58" y="58" width="4" height="4" fill="#162820"/>
+              <rect x="64" y="60" width="8" height="6" fill="#162820"/>
+              <rect x="36" y="66" width="4" height="6" fill="#162820"/>
+              <rect x="42" y="68" width="8" height="4" fill="#5E8F80"/>
+              <rect x="52" y="66" width="4" height="6" fill="#162820"/>
+              <rect x="58" y="66" width="6" height="4" fill="#5E8F80"/>
+            </svg>
+          </div>
+          <div class="app-qr-label">
+            <strong>Scan to download</strong>
+            <span>Points to Google Play</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="section-tag">Questions</div>
+    <h2 class="section-title text-center">Frequently asked <span class="gradient-text">questions</span></h2>
+    <div class="faq-grid">
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>Is my identity really kept anonymous?</span><div class="faq-arrow">+</div></div>
+        <div class="faq-a">Yes, completely. You never need to share your real name, email, or any identifying information. Our counsellors only see your alias and what you choose to share in the session. Our platform is designed from the ground up with privacy as the core principle.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>How quickly can I connect with a counsellor?</span><div class="faq-arrow">+</div></div>
+        <div class="faq-a">In most cases, you're connected within 2 minutes. We have counsellors available 24/7 across time zones. During peak hours, wait times may be slightly longer but rarely exceed 15 minutes.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>Are the counsellors qualified professionals?</span><div class="faq-arrow">+</div></div>
+        <div class="faq-a">Every counsellor on MindALot is a verified, licensed mental health professional with a minimum of 3 years of clinical experience. They are trained in evidence-based approaches including CBT, DBT, mindfulness-based therapy, and more. We vet and continuously evaluate every counsellor on our platform.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>What languages are supported?</span><div class="faq-arrow">+</div></div>
+        <div class="faq-a">We currently support 12 languages including English, Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia, and Assamese. We are actively expanding our language coverage.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>What if I need more than counselling?</span><div class="faq-arrow">+</div></div>
+        <div class="faq-a">We have a clinical escalation pathway. If your counsellor determines that you need psychiatric support or in-person care, they will facilitate a warm referral to one of our verified partner hospitals and clinics — with your consent. Your continuity of care is our priority.</div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-q"><span>How does institutional or corporate access work?</span><div class="faq-arrow">+</div></div>
+        <div class="faq-a">Organisations purchase bulk access for their members or employees. Each user gets a private, anonymous account. The institution only sees aggregate, anonymised analytics — never individual session details. Setup typically takes less than one week.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog section" id="blog">
+  <div class="container">
+    <div class="section-tag">Latest</div>
+    <h2 class="section-title text-center">From our <span class="gradient-text">blog</span></h2>
+    <div class="full-blog-grid">
+      <div class="full-blog-card reveal">
+        <div class="fbc-img fbi1"></div>
+        <div class="fbc-body">
+          <div class="fbc-tag">Stress Management</div>
+          <h3>Mental Wellness Without Overthinking: 7 Micro-Habits That Actually Stick</h3>
+          <p>Small, consistent changes that compound into significant wellbeing improvements. Research-backed, practical, and designed for busy lives.</p>
+          <div class="fbc-footer"><span>Dr. Priya Sharma</span><span>Mar 20, 2025</span><span>8 min read</span></div>
+        </div>
+      </div>
+      <div class="full-blog-card reveal delay-1">
+        <div class="fbc-img fbi2"></div>
+        <div class="fbc-body">
+          <div class="fbc-tag">Anger</div>
+          <h3>Anger is Information: How to Listen to Your Emotions Instead of Suppressing Them</h3>
+          <p>Anger isn't the enemy. Learning what it's telling you is the beginning of emotional intelligence.</p>
+          <div class="fbc-footer"><span>Vivek Nair</span><span>Mar 15, 2025</span><span>6 min read</span></div>
+        </div>
+      </div>
+      <div class="full-blog-card reveal delay-2">
+        <div class="fbc-img fbi3"></div>
+        <div class="fbc-body">
+          <div class="fbc-tag">Student Wellness</div>
+          <h3>Surviving Exam Season Without Losing Your Mind — A Student's Guide</h3>
+          <p>Practical strategies from counsellors who have worked with thousands of students through exam anxiety.</p>
+          <div class="fbc-footer"><span>Rahul Menon</span><span>Mar 10, 2025</span><span>7 min read</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="section-tag">Get in Touch</div>
+    <h2 class="section-title text-center">We'd love to <span class="gradient-text">hear from you</span></h2>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="ci-icon">📧</div>
+          <div><strong>Email</strong><br>info@mindalot.care</div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📞</div>
+          <div><strong>Phone</strong><br>+91-96062-58596</div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">💬</div>
+          <div><strong>WhatsApp</strong><br>+91-99006-55784</div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📍</div>
+          <div><strong>Office</strong><br>1st N Block, Rajajinagar,<br>Bengaluru, Karnataka 560010</div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn">in</a>
+          <a href="#" class="social-btn">ig</a>
+          <a href="#" class="social-btn">yt</a>
+          <a href="#" class="social-btn">wa</a>
+        </div>
+      </div>
+      <div class="contact-form reveal delay-1">
+        <form onsubmit="submitContact(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="e.g. Priya" required>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option>General Enquiry</option>
+              <option>Institutional Partnership</option>
+              <option>Corporate Wellness</option>
+              <option>Join as Counsellor</option>
+              <option>Technical Support</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:1rem">
+            <div class="logo-icon">M</div>
+            <span style="color:white;font-size:1.4rem;font-weight:700">Mind<span class="logo-accent">ALot</span></span>
+          </div>
+          <p>Making mental health support accessible, anonymous, and effective for everyone — one conversation at a time.</p>
+          <div class="footer-badge">🔒 HIPAA Compliant &nbsp;|&nbsp; ISO 27001 Certified</div>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="#services">Individual Counselling</a>
+          <a href="#services">Corporate Wellness</a>
+          <a href="#services">Institutional Support</a>
+          <a href="#resources">Content Hub</a>
+          <a href="#resources">Self-Assessments</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#blog">Blog</a>
+          <a href="#resources">Video Library</a>
+          <a href="#resources">Podcasts</a>
+          <a href="#faq">FAQs</a>
+          <a href="#counselors">Meet Counsellors</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About Us</a>
+          <a href="#contact">Careers</a>
+          <a href="#contact">Partner With Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2025 MindALot Technologies Pvt. Ltd. · Bengaluru, India · All rights reserved.</p>
+      <p class="crisis-line">🆘 In crisis? Call <strong>iCall: 9152987821</strong> or <strong>Vandrevala: 1860-2662-345</strong></p>
+    </div>
+  </div>
+</footer>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="bookingModal" onclick="closeModal(event)" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+  <div class="bk-modal">
+    <!-- LEFT PANEL -->
+    <div class="bk-panel">
+      <div class="bk-panel-top">
+        <div class="bk-logo">
+          <div class="bk-logo-icon">M</div>
+          <span>Mind<strong>ALot</strong></span>
+        </div>
+        <h3 class="bk-panel-title">Your wellness journey starts here</h3>
+        <p class="bk-panel-sub">100% anonymous · Licensed counsellors · Available 24/7</p>
+      </div>
+      <div class="bk-trust-list">
+        <div class="bk-trust-item"><span class="bk-trust-dot"></span>End-to-end encrypted sessions</div>
+        <div class="bk-trust-item"><span class="bk-trust-dot"></span>No real name required ever</div>
+        <div class="bk-trust-item"><span class="bk-trust-dot"></span>Cancel or reschedule anytime</div>
+        <div class="bk-trust-item"><span class="bk-trust-dot"></span>First session often subsidised</div>
+      </div>
+      <div class="bk-quote">
+        <svg width="28" height="20" viewBox="0 0 28 20" fill="none"><path d="M0 20V12C0 5.373 4.477 1.12 13.43 0l1.14 2.08C10.1 3.2 7.9 5.52 7.2 9.04H12V20H0ZM16 20V12C16 5.373 20.477 1.12 29.43 0l1.14 2.08C26.1 3.2 23.9 5.52 23.2 9.04H28V20H16Z" fill="rgba(255,255,255,0.25)"/></svg>
+        <p>"Reaching out was the hardest — but best decision I ever made."</p>
+        <span>— MindALot user, Bangalore</span>
+      </div>
+      <div class="bk-panel-orbs">
+        <div class="bk-orb bk-orb1"></div>
+        <div class="bk-orb bk-orb2"></div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL — STEP 1 -->
+    <div class="bk-form-panel" id="step1">
+      <button class="bk-close" onclick="closeBooking()" aria-label="Close booking modal">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="1" y1="1" x2="13" y2="13"/><line x1="13" y1="1" x2="1" y2="13"/></svg>
+      </button>
+
+      <div class="bk-step-track">
+        <div class="bk-step-bar"><div class="bk-step-fill" id="bkStepFill"></div></div>
+        <span class="bk-step-label" id="bkStepLabel">Step 1 of 3</span>
+      </div>
+
+      <!-- STEP A: Identity -->
+      <div class="bk-substep" id="bkA">
+        <h2 class="bk-form-title" id="bookingTitle">Let's get started</h2>
+        <p class="bk-form-sub">No real name needed — use any alias you like.</p>
+
+        <div class="bk-field">
+          <input type="text" id="bName" class="bk-input" placeholder=" " autocomplete="off">
+          <label for="bName" class="bk-label">Your Name / Alias</label>
+          <div class="bk-field-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+
+        <div class="bk-field">
+          <input type="email" id="bEmail" class="bk-input" placeholder=" " autocomplete="off">
+          <label for="bEmail" class="bk-label">Email <span class="bk-optional">(optional)</span></label>
+          <div class="bk-field-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+        </div>
+
+        <p class="bk-section-label">What brings you here?</p>
+        <div class="bk-chips" id="concernChips">
+          <button type="button" class="bk-chip active" data-val="Anxiety / Worry">😰 Anxiety</button>
+          <button type="button" class="bk-chip" data-val="Stress / Burnout">🔥 Burnout</button>
+          <button type="button" class="bk-chip" data-val="Depression / Low Mood">😔 Depression</button>
+          <button type="button" class="bk-chip" data-val="Relationship Issues">💔 Relationships</button>
+          <button type="button" class="bk-chip" data-val="Academic Pressure">📚 Academic</button>
+          <button type="button" class="bk-chip" data-val="Grief / Loss">🕊️ Grief</button>
+          <button type="button" class="bk-chip" data-val="Self-Esteem">💛 Self-Esteem</button>
+          <button type="button" class="bk-chip" data-val="Something Else">✦ Other</button>
+        </div>
+
+        <button class="bk-next-btn" onclick="bkGoStep('B')">
+          Continue
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+
+      <!-- STEP B: Counsellor + Schedule -->
+      <div class="bk-substep hidden" id="bkB">
+        <h2 class="bk-form-title">Choose your counsellor</h2>
+        <p class="bk-form-sub">Or let us match you with the perfect fit.</p>
+
+        <div class="bk-counselor-grid" id="counselorPicker">
+          <div class="bk-counselor-card active" data-val="" onclick="pickCounselor(this)">
+            <div class="bk-counselor-av bk-av-auto">✦</div>
+            <div class="bk-counselor-name">Auto-match</div>
+            <div class="bk-counselor-spec">Best fit for me</div>
+          </div>
+          <div class="bk-counselor-card" data-val="Dr. Priya Sharma" onclick="pickCounselor(this)">
+            <div class="bk-counselor-av bk-av-1">PS</div>
+            <div class="bk-counselor-name">Dr. Priya</div>
+            <div class="bk-counselor-spec">Anxiety · CBT</div>
+          </div>
+          <div class="bk-counselor-card" data-val="Rahul Menon" onclick="pickCounselor(this)">
+            <div class="bk-counselor-av bk-av-2">RM</div>
+            <div class="bk-counselor-name">Rahul</div>
+            <div class="bk-counselor-spec">Stress · Career</div>
+          </div>
+          <div class="bk-counselor-card" data-val="Dr. Ananya Bose" onclick="pickCounselor(this)">
+            <div class="bk-counselor-av bk-av-3">AB</div>
+            <div class="bk-counselor-name">Dr. Ananya</div>
+            <div class="bk-counselor-spec">Trauma · EMDR</div>
+          </div>
+          <div class="bk-counselor-card" data-val="Vivek Nair" onclick="pickCounselor(this)">
+            <div class="bk-counselor-av bk-av-4">VN</div>
+            <div class="bk-counselor-name">Vivek</div>
+            <div class="bk-counselor-spec">Identity · Mind</div>
+          </div>
+        </div>
+
+        <div class="bk-row">
+          <div class="bk-field">
+            <input type="date" id="bDate" class="bk-input bk-input-date" placeholder=" ">
+            <label for="bDate" class="bk-label bk-label-up">Preferred Date</label>
+          </div>
+          <div class="bk-field">
+            <select id="bTime" class="bk-select">
+              <option value="Morning (8am–12pm)">🌅 Morning</option>
+              <option value="Afternoon (12pm–5pm)">☀️ Afternoon</option>
+              <option value="Evening (5pm–9pm)">🌇 Evening</option>
+              <option value="Night (9pm–12am)">🌙 Night</option>
+            </select>
+            <label class="bk-label bk-label-up">Preferred Time</label>
+          </div>
+        </div>
+
+        <div class="bk-btn-row">
+          <button class="bk-back-btn" onclick="bkGoStep('A')">← Back</button>
+          <button class="bk-next-btn" onclick="bkGoStep('C')">
+            Continue
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP C: Session type -->
+      <div class="bk-substep hidden" id="bkC">
+        <h2 class="bk-form-title">How do you want to connect?</h2>
+        <p class="bk-form-sub">All modes are equally private and secure.</p>
+
+        <div class="bk-stype-grid">
+          <div class="bk-stype-card active" onclick="selectType(this,'chat')">
+            <div class="bk-stype-icon">💬</div>
+            <div class="bk-stype-name">Text Chat</div>
+            <div class="bk-stype-desc">Type at your own pace, fully anonymous</div>
+          </div>
+          <div class="bk-stype-card" onclick="selectType(this,'voice')">
+            <div class="bk-stype-icon">🎧</div>
+            <div class="bk-stype-name">Voice Call</div>
+            <div class="bk-stype-desc">Private audio, no video required</div>
+          </div>
+          <div class="bk-stype-card" onclick="selectType(this,'video')">
+            <div class="bk-stype-icon">📹</div>
+            <div class="bk-stype-name">Video Session</div>
+            <div class="bk-stype-desc">Face-to-face — turn camera off anytime</div>
+          </div>
+        </div>
+
+        <div class="bk-btn-row">
+          <button class="bk-back-btn" onclick="bkGoStep('B')">← Back</button>
+          <button class="bk-next-btn" onclick="confirmBooking()">
+            Confirm Booking ✓
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL — STEP 2 SUCCESS -->
+    <div class="bk-form-panel bk-success hidden" id="step2">
+      <button class="bk-close" onclick="closeBooking()" aria-label="Close">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="1" y1="1" x2="13" y2="13"/><line x1="13" y1="1" x2="1" y2="13"/></svg>
+      </button>
+      <div class="bk-success-icon">
+        <svg width="52" height="52" viewBox="0 0 52 52" fill="none"><circle cx="26" cy="26" r="26" fill="rgba(196,149,106,0.15)"/><path d="M15 27l8 8 14-16" stroke="#C4956A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h2 class="bk-form-title">You're all set!</h2>
+      <p class="bk-form-sub">Your session request is confirmed. We'll match you with the right counsellor and send details to your email if provided.</p>
+      <div class="bk-summary" id="bookingSummary"></div>
+      <div class="bk-privacy-note">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Your session is 100% confidential. Your counsellor only sees what you choose to share.
+      </div>
+      <button class="bk-next-btn" onclick="closeBooking()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- QUIZ MODAL -->
+<div class="modal-overlay" id="quizModal" onclick="closeQuiz(event)">
+  <div class="modal-box quiz-modal-box">
+    <button class="modal-close" onclick="closeQuizModal()">✕</button>
+    <div id="quizContent"></div>
+  </div>
+</div>
+
+<!-- CHATBOT -->
+<div class="chatbot-wrapper" id="chatbotWrapper">
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <div class="chat-avatar">🧠</div>
+      <div class="chat-header-info">
+        <div class="chat-title">MindBot</div>
+        <div class="chat-status"><span class="online-dot"></span> Always here for you</div>
+      </div>
+      <button class="chat-minimize" onclick="toggleChat()">−</button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="quick-replies" id="quickReplies"></div>
+    <div class="chat-input-area">
+      <input type="text" id="chatInput" placeholder="Type your message…" onkeypress="handleChatKey(event)">
+      <button class="chat-send" onclick="sendMessage()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </div>
+  </div>
+  <button class="chat-fab" id="chatFab" onclick="toggleChat()">
+    <span class="fab-icon">💬</span>
+    <span class="fab-badge" id="fabBadge">1</span>
+  </button>
+</div>
+
+<div id="toastContainer" aria-live="assertive" aria-atomic="true"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
